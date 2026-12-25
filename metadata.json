@@ -1,0 +1,6 @@
+{
+  "name": "Shared Expense Assistant",
+  "description": "An AI-powered shared-expense reconciliation prototype that converts natural-language payment updates into structured, participant-wise settlement summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
